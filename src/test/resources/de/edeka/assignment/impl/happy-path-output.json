@@ -1,0 +1,30 @@
+[
+  {
+    "shipment_id": "j93jf923jf23jg9f",
+    "shipment_date": "2022-03-20T08:15:00Z",
+    "shipment_status": "shipped",
+    "orders": [
+      {
+        "order_id": "1234567892",
+        "value": 4295
+      }
+    ],
+    "total_value": 4295
+  },
+  {
+    "shipment_id": "d923jd29j91d1gh6",
+    "shipment_date": "2022-05-20T11:50:48Z",
+    "shipment_status": "shipped",
+    "orders": [
+      {
+        "order_id": "1234567891",
+        "value": 249
+      },
+      {
+        "order_id": "1234567890",
+        "value": 6477
+      }
+    ],
+    "total_value": 6726
+  }
+]
