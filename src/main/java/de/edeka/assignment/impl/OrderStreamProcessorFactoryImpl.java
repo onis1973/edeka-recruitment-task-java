@@ -9,7 +9,6 @@ import de.edeka.assignment.api.OrderStreamProcessor;
 public final class OrderStreamProcessorFactoryImpl implements OrderStreamProcessorFactory {
     @Override
     public OrderStreamProcessor createProcessor(int maxOrders, Duration maxTime) {
-        throw new UnsupportedOperationException(
-                "Please implement me; see README.md for the specification");
+        return new OrderStreamProcessorImpl(maxOrders, maxTime);
     }
 }

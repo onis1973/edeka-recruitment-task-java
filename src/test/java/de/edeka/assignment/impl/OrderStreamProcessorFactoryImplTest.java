@@ -13,7 +13,6 @@ import java.util.Scanner;
 import java.util.ServiceLoader;
 import java.util.stream.Stream;
 import org.json.JSONException;
-import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.Arguments;
@@ -30,7 +29,6 @@ final class OrderStreamProcessorFactoryImplTest {
                         100, Duration.ofSeconds(30), "happy-path-input.json-stream", "happy-path-output.json"));
     }
 
-    @Disabled
     @ParameterizedTest
     @MethodSource("testProcessInputProvider")
     void testProcess(
